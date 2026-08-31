@@ -1,0 +1,19 @@
+@theme {
+  --color-background: #f8fafc;
+  --color-foreground: #0f172a;
+  --color-muted: #5b6b7a;
+  --color-accent: #3b9edb;
+  --color-accent-foreground: #141e28;
+  --color-primary: #152536;
+  --color-surface: #1a2c40;
+  --color-timber: #c28b53;
+  --color-timber-foreground: #141e28;
+  --color-on-dark: #ffffff;
+  --color-card: #ffffff;
+  --color-border: rgb(59 158 219 / 0.2);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bebas), ui-sans-serif, sans-serif;
+  --font-label: var(--font-space-grotesk), ui-sans-serif, sans-serif;
+  --radius: 0.25rem;
+  --tracking-label: 0.15em;
+}
